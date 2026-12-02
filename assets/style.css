@@ -5,7 +5,7 @@
 :root {
   --text: #1d1d1f;
   --muted: #666666;
-  --link: #b8860b;
+  --link: #1a4b8c;
   --rule: #dddddd;
 }
 
@@ -17,26 +17,53 @@ body {
   line-height: 1.55;
   color: var(--text);
   background: #fbfbfa;
-  max-width: 780px;
+  max-width: 1000px;
   margin: 0 auto;
-  padding: 2rem 1.25rem 4rem;
+  padding: 2.5rem 1.25rem 4rem;
+  display: flex;
+  gap: 3.5rem;
+  align-items: flex-start;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+  max-width: 780px;
 }
 
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* --- Navigation --- */
+/* --- Navigation (left sidebar) --- */
 nav {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-bottom: 2.5rem;
-  border-bottom: 1px solid var(--rule);
-  padding-bottom: 0.75rem;
+  width: 130px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding-top: 0.45rem;
 }
-nav a { margin-right: 1.5rem; color: var(--link); }
+nav a { color: var(--link); }
 nav a.current { color: var(--text); font-weight: bold; }
+
+@media (max-width: 640px) {
+  body { flex-direction: column; gap: 0; padding-top: 2rem; }
+  nav {
+    width: auto;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin-bottom: 2.5rem;
+    padding-top: 0;
+  }
+}
 
 /* --- Headings --- */
 h1 {
@@ -142,8 +169,6 @@ details p { margin: 0 0 0.6rem; }
 /* --- Footer --- */
 footer {
   margin-top: 3.5rem;
-  padding-top: 0.75rem;
-  border-top: 1px solid var(--rule);
   font-size: 0.85rem;
   color: var(--muted);
 }
