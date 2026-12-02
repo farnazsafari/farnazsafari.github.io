@@ -34,7 +34,7 @@ main {
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* --- Navigation (left sidebar) --- */
+/* --- Navigation (right sidebar) --- */
 nav {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
@@ -42,6 +42,7 @@ nav {
   text-transform: uppercase;
   width: 130px;
   flex-shrink: 0;
+  order: 2;
   position: sticky;
   top: 2.5rem;
   display: flex;
@@ -56,6 +57,7 @@ nav a.current { color: var(--text); font-weight: bold; }
   body { flex-direction: column; gap: 0; padding-top: 2rem; }
   nav {
     width: auto;
+    order: 0;
     position: static;
     flex-direction: row;
     flex-wrap: wrap;
