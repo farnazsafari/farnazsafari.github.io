@@ -21,20 +21,22 @@ body {
   margin: 0 auto;
   padding: 2.5rem 1.25rem 4rem;
   display: flex;
-  gap: 3.5rem;
-  align-items: flex-start;
+  gap: 2.5rem;
+  align-items: stretch;
 }
 
 main {
   flex: 1;
   min-width: 0;
-  max-width: 780px;
+  max-width: 820px;
+  padding-left: 2.5rem;
+  border-left: 1px solid var(--rule);
 }
 
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* --- Navigation (right sidebar) --- */
+/* --- Navigation (left sidebar, separated from the text by a rule) --- */
 nav {
   font-family: Helvetica, Arial, sans-serif;
   font-size: 0.85rem;
@@ -42,22 +44,23 @@ nav {
   text-transform: uppercase;
   width: 130px;
   flex-shrink: 0;
-  order: 2;
+  align-self: flex-start;
   position: sticky;
   top: 2.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
-  padding-top: 0.45rem;
+  padding-top: 3rem;
 }
 nav a { color: var(--link); }
 nav a.current { color: var(--text); font-weight: bold; }
 
 @media (max-width: 640px) {
   body { flex-direction: column; gap: 0; padding-top: 2rem; }
+  main { padding-left: 0; border-left: none; }
   nav {
     width: auto;
-    order: 0;
+    align-self: auto;
     position: static;
     flex-direction: row;
     flex-wrap: wrap;
