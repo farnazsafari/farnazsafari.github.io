@@ -55,6 +55,20 @@ nav {
 nav a { color: var(--link); }
 nav a.current { color: var(--text); font-weight: bold; }
 
+/* Home page: portrait and "last updated" live in the sidebar */
+nav .portrait {
+  width: 100%;
+  margin-top: 1.5rem;
+}
+nav footer {
+  margin-top: 0.75rem;
+  font-family: Charter, Georgia, "Times New Roman", serif;
+  font-size: 0.8rem;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--muted);
+}
+
 @media (max-width: 640px) {
   body { flex-direction: column; gap: 0; padding-top: 2rem; }
   main { padding-left: 0; border-left: none; }
@@ -68,6 +82,8 @@ nav a.current { color: var(--text); font-weight: bold; }
     margin-bottom: 2.5rem;
     padding-top: 0;
   }
+  nav .portrait { width: 160px; flex: 0 0 160px; margin-right: calc(100% - 160px); margin-top: 1rem; }
+  nav footer { flex-basis: 100%; margin-top: 0; }
 }
 
 /* --- Headings --- */
@@ -113,6 +129,16 @@ h2:first-of-type { margin-top: 0; }
   color: var(--muted);
 }
 .contact a { white-space: nowrap; }
+
+.field-notice {
+  margin-top: 1.5rem;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--link);
+  background: #e3f0ed;
+  font-size: 0.97rem;
+  line-height: 1.6;
+}
+.field-notice a { font-weight: bold; }
 
 .market-notice {
   margin-top: 1.25rem;
