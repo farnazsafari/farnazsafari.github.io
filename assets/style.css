@@ -55,19 +55,20 @@ nav {
 nav a { color: var(--link); }
 nav a.current { color: var(--text); font-weight: bold; }
 
-/* Home page: portrait and "last updated" live in the sidebar */
+/* Sidebar extras: portrait (home only) and "last updated" */
 nav .portrait {
   width: 100%;
   margin-top: 1.5rem;
 }
 nav footer {
-  margin-top: 0.75rem;
+  margin-top: 1.5rem;
   font-family: Charter, Georgia, "Times New Roman", serif;
   font-size: 0.8rem;
   letter-spacing: 0;
   text-transform: none;
   color: var(--muted);
 }
+nav .portrait + footer { margin-top: 0.75rem; }
 
 @media (max-width: 640px) {
   body { flex-direction: column; gap: 0; padding-top: 2rem; }
@@ -99,8 +100,7 @@ h1 {
 h2 {
   font-size: 1.2rem;
   margin: 2.5rem 0 1rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 3px solid var(--link);
+  color: var(--link);
   font-weight: bold;
 }
 h2:first-of-type { margin-top: 0; }
@@ -133,7 +133,6 @@ h2:first-of-type { margin-top: 0; }
 .field-notice {
   margin-top: 1.5rem;
   padding: 0.75rem 1rem;
-  border-left: 4px solid var(--link);
   background: #e3f0ed;
   font-size: 0.97rem;
   line-height: 1.6;
@@ -196,13 +195,6 @@ details p { margin: 0 0 0.6rem; }
 .teach-item { margin-bottom: 1.1rem; }
 .teach-item .course { font-weight: bold; }
 .teach-item .detail { color: var(--muted); font-size: 0.95rem; display: block; }
-
-/* --- Footer --- */
-footer {
-  margin-top: 3.5rem;
-  font-size: 0.85rem;
-  color: var(--muted);
-}
 
 /* --- Analytics consent banner --- */
 .consent {
