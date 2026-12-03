@@ -44,9 +44,6 @@ nav {
   text-transform: uppercase;
   width: 170px;
   flex-shrink: 0;
-  align-self: flex-start;
-  position: sticky;
-  top: 2.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.9rem;
@@ -61,22 +58,20 @@ nav .portrait {
   margin-top: 1.5rem;
 }
 nav footer {
-  margin-top: 1.5rem;
+  margin-top: auto;
+  padding-top: 1.5rem;
   font-family: Charter, Georgia, "Times New Roman", serif;
   font-size: 0.8rem;
   letter-spacing: 0;
   text-transform: none;
   color: var(--muted);
 }
-nav .portrait + footer { margin-top: 0.75rem; }
 
 @media (max-width: 640px) {
   body { flex-direction: column; gap: 0; padding-top: 2rem; }
   main { padding-left: 0; border-left: none; }
   nav {
     width: auto;
-    align-self: auto;
-    position: static;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 0.5rem 1.5rem;
@@ -84,7 +79,7 @@ nav .portrait + footer { margin-top: 0.75rem; }
     padding-top: 0;
   }
   nav .portrait { width: 160px; flex: 0 0 160px; margin-right: calc(100% - 160px); margin-top: 1rem; }
-  nav footer { flex-basis: 100%; margin-top: 0; }
+  nav footer { flex-basis: 100%; margin-top: 0; padding-top: 0; }
 }
 
 /* --- Headings --- */
